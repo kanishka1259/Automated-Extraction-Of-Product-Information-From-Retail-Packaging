@@ -1,0 +1,72 @@
+<View>
+  <!-- ============================================================
+       PART A — OCR ground truth correction
+       Draw/keep boxes over text regions, correct the transcription.
+       This is what feeds the PaddleOCR recognizer fine-tuning.
+       ============================================================ -->
+  <Header value="1. Correct OCR text regions" />
+  <Image name="image" value="$image" zoom="true" zoomControl="true" />
+
+  <RectangleLabels name="bbox" toName="image">
+    <Label value="text_line" background="#1D9E75" />
+  </RectangleLabels>
+
+  <TextArea
+    name="transcription"
+    toName="image"
+    editable="true"
+    perRegion="true"
+    required="false"
+    maxSubmissions="1"
+    rows="2"
+    placeholder="Corrected text for this region"
+    displayMode="region-list"
+  />
+
+  <!-- ============================================================
+       PART B — Reference: what the pipeline predicted
+       Read-only, just so the annotator has context while correcting.
+       ============================================================ -->
+  <Header value="2. Pipeline's draft extraction (reference only)" />
+  <Text name="predicted_json" value="$predicted_json" />
+
+  <!-- ============================================================
+       PART C — Corrected structured fields
+       Category-aware: FSSAI only applies to food items. Every
+       packaged item (food or not) carries Legal Metrology fields
+       (MRP, net qty, mfg/importer/packer, consumer care).
+       ============================================================ -->
+  <Header value="3. Correct structured fields" />
+
+  <Choices name="category" toName="image" choice="single" required="true">
+    <Choice value="food" />
+    <Choice value="beverage" />
+    <Choice value="cosmetics_personal_care" />
+    <Choice value="household_cleaning" />
+    <Choice value="electronics" />
+    <Choice value="stationery" />
+    <Choice value="other" />
+  </Choices>
+
+  <Header value="Common to all categories (Legal Metrology)" />
+  <TextArea name="brand" toName="image" editable="true" rows="1" placeholder="Brand name" />
+  <TextArea name="product_name" toName="image" editable="true" rows="1" placeholder="Product name" />
+  <TextArea name="mrp" toName="image" editable="true" rows="1" placeholder="MRP e.g. Rs 99.00" />
+  <TextArea name="net_quantity" toName="image" editable="true" rows="1" placeholder="e.g. 200 g / 1 L" />
+  <TextArea name="mfg_date" toName="image" editable="true" rows="1" placeholder="Manufacturing date" />
+  <TextArea name="expiry_or_best_before" toName="image" editable="true" rows="1" placeholder="Expiry / best before" />
+  <TextArea name="batch_number" toName="image" editable="true" rows="1" placeholder="Batch / lot number" />
+  <TextArea name="manufacturer_packer_importer" toName="image" editable="true" rows="2" placeholder="Manufacturer / packer / importer address" />
+  <TextArea name="consumer_care" toName="image" editable="true" rows="1" placeholder="Consumer care contact" />
+  <TextArea name="barcode" toName="image" editable="true" rows="1" placeholder="Barcode / SKU if visible" />
+
+  <Header value="Food / beverage only" />
+  <TextArea name="fssai_number" toName="image" editable="true" rows="1" placeholder="14-digit FSSAI number (leave blank if not food)" />
+  <TextArea name="ingredients" toName="image" editable="true" rows="3" placeholder="Ingredients list" />
+  <TextArea name="allergens" toName="image" editable="true" rows="1" placeholder="Allergen warnings" />
+  <TextArea name="nutrition_facts" toName="image" editable="true" rows="3" placeholder="Nutrition table, key: value per line" />
+
+  <Header value="Non-food, when applicable" />
+  <TextArea name="warnings_safety" toName="image" editable="true" rows="2" placeholder="Safety / usage warnings" />
+  <TextArea name="warranty" toName="image" editable="true" rows="1" placeholder="Warranty period, if stated" />
+</View>

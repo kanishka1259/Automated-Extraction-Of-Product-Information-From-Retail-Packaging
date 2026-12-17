@@ -1,0 +1,14 @@
+# Environments
+venv/
+.env
+__pycache__/
+*.pyc
+
+# Raw image dataset (1.14 GB)
+dataset/
+
+# Scratch & reports
+*.html
+*.log
+.DS_Store
+Thumbs.db
