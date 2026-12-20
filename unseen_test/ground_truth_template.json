@@ -1,0 +1,31 @@
+{
+  "products": [
+    {
+      "product_id": "prod01",
+      "images": [
+        "prod01_front.jpg",
+        "prod01_back.jpg",
+        "prod01_dates.jpg"
+      ],
+      "fields": {
+        "barcode": "8901234567890",
+        "category": "food_beverage",
+        "brand": "Example Brand",
+        "product_name": "Masala Oats",
+        "mrp": "Rs. 99.00",
+        "net_quantity": "400 g",
+        "mfg_date": "15/08/2026",
+        "expiry_or_best_before": "9 months from mfg",
+        "batch_number": "B2608A",
+        "manufacturer_packer_importer": "Example Foods Pvt. Ltd., Bengaluru",
+        "consumer_care": "Phone: 18001234567 | Email: care@example.com",
+        "fssai_number": "10012011000123",
+        "ingredients": "Wholegrain Oats, Salt, Spices and Condiments",
+        "allergens": "Contains Oats. May contain wheat and milk.",
+        "nutrition_facts": "Energy 380 kcal, Protein 11g, Carbohydrate 68g",
+        "warnings_safety": "",
+        "warranty": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "total_clean_images": 567,
+  "total_brand_clusters": 461,
+  "multi_image_clusters": 27,
+  "largest_cluster_size": 26,
+  "split_counts": {
+    "train": 425,
+    "val": 68,
+    "test_holdout": 74
+  },
+  "split_cluster_counts": {
+    "train": 348,
+    "val": 53,
+    "test_holdout": 60
+  },
+  "category_distribution": {
+    "train": {
+      "household_cleaning": 25,
+      "food_beverage": 382,
+      "electronics": 3,
+      "cosmetics_personal_care": 7,
+      "stationery": 5,
+      "other": 3
+    },
+    "val": {
+      "food_beverage": 60,
+      "electronics": 1,
+      "household_cleaning": 6,
+      "cosmetics_personal_care": 1
+    },
+    "test_holdout": {
+      "food_beverage": 65,
+      "household_cleaning": 3,
+      "electronics": 3,
+      "cosmetics_personal_care": 3
+    }
+  },
+  "cross_split_leakage": {}
+}

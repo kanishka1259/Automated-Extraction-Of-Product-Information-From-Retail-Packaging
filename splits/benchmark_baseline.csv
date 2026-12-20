@@ -1,0 +1,17 @@
+model,field,field_type,gt_count,pred_count,primary_acc,exact_match,numeric_match,levenshtein_sim,precision,f1,hallucination_rate
+rules,barcode,exact,25,22,0.8,0.8,,0.8,0.9091,0.8511,0.0408
+rules,category,exact,74,74,0.8243,0.8243,,0.8666,0.8243,0.8243,0.0
+rules,brand,text,39,74,0.1026,0.1026,,0.1956,0.0541,0.0708,1.0
+rules,product_name,text,40,71,0.025,0.025,,0.1543,0.0141,0.018,0.9706
+rules,mrp,mrp,69,34,0.3043,0.3043,0.3043,0.4294,0.6176,0.4078,0.0
+rules,net_quantity,net_qty,61,51,0.7213,0.2295,0.7213,0.6072,0.8627,0.7857,0.1538
+rules,mfg_date,date,72,26,0.2639,0.2639,0.2083,0.3184,0.7308,0.3878,0.0
+rules,expiry_or_best_before,date,68,23,0.2941,0.1324,0.2353,0.2118,0.8696,0.4396,0.0
+rules,batch_number,exact,70,39,0.3143,0.3143,,0.347,0.5641,0.4037,0.0
+rules,manufacturer_packer_importer,text,37,18,0.027,0.027,,0.15,0.0556,0.0364,0.027
+rules,consumer_care,text,28,22,0.5714,0.1429,,0.6433,0.7273,0.64,0.0217
+rules,fssai_number,exact,18,12,0.6111,0.6111,,0.6429,0.9167,0.7333,0.0
+rules,ingredients,text,22,17,0.0,0.0,,0.3284,0.0,0.0,0.0192
+rules,allergens,text,2,0,0.0,0.0,,0.0,,0.0,0.0
+rules,nutrition_facts,text,4,10,0.0,0.0,,0.3132,0.0,0.0,0.0857
+rules,warnings_safety,text,8,0,0.0,0.0,,0.0,,0.0,0.0

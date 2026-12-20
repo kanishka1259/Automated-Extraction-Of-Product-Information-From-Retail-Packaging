@@ -1,0 +1,3001 @@
+{
+  "rules": {
+    "summary": {
+      "items_evaluated": 74,
+      "active_fields": 16,
+      "macro_exact_match": 0.2360792046901906,
+      "macro_primary_acc": 0.30371291801158473,
+      "macro_f1": 0.34989788402381145,
+      "macro_levenshtein": 0.3755014125695922,
+      "key_fields_primary_acc": 0.39029263138996484,
+      "key_fields_f1": 0.46175105736529753
+    },
+    "per_field": {
+      "barcode": {
+        "type": "exact",
+        "gt_count": 25,
+        "pred_count": 22,
+        "exact_match": 0.8,
+        "numeric_match": null,
+        "levenshtein_sim": 0.8,
+        "primary_acc": 0.8,
+        "precision": 0.9090909090909091,
+        "f1": 0.8510638297872342,
+        "hallucination_rate": 0.04081632653061224
+      },
+      "category": {
+        "type": "exact",
+        "gt_count": 74,
+        "pred_count": 74,
+        "exact_match": 0.8243243243243243,
+        "numeric_match": null,
+        "levenshtein_sim": 0.8665622143883014,
+        "primary_acc": 0.8243243243243243,
+        "precision": 0.8243243243243243,
+        "f1": 0.8243243243243243,
+        "hallucination_rate": 0.0
+      },
+      "brand": {
+        "type": "text",
+        "gt_count": 39,
+        "pred_count": 74,
+        "exact_match": 0.10256410256410256,
+        "numeric_match": null,
+        "levenshtein_sim": 0.19557620253360442,
+        "primary_acc": 0.10256410256410256,
+        "precision": 0.05405405405405406,
+        "f1": 0.07079646017699115,
+        "hallucination_rate": 1.0
+      },
+      "product_name": {
+        "type": "text",
+        "gt_count": 40,
+        "pred_count": 71,
+        "exact_match": 0.025,
+        "numeric_match": null,
+        "levenshtein_sim": 0.1543319776934943,
+        "primary_acc": 0.025,
+        "precision": 0.014084507042253521,
+        "f1": 0.018018018018018018,
+        "hallucination_rate": 0.9705882352941176
+      },
+      "mrp": {
+        "type": "mrp",
+        "gt_count": 69,
+        "pred_count": 34,
+        "exact_match": 0.30434782608695654,
+        "numeric_match": 0.30434782608695654,
+        "levenshtein_sim": 0.4293909592822636,
+        "primary_acc": 0.30434782608695654,
+        "precision": 0.6176470588235294,
+        "f1": 0.4077669902912621,
+        "hallucination_rate": 0.0
+      },
+      "net_quantity": {
+        "type": "net_qty",
+        "gt_count": 61,
+        "pred_count": 51,
+        "exact_match": 0.22950819672131148,
+        "numeric_match": 0.7213114754098361,
+        "levenshtein_sim": 0.6072338091938948,
+        "primary_acc": 0.7213114754098361,
+        "precision": 0.8627450980392157,
+        "f1": 0.7857142857142857,
+        "hallucination_rate": 0.15384615384615385
+      },
+      "mfg_date": {
+        "type": "date",
+        "gt_count": 72,
+        "pred_count": 26,
+        "exact_match": 0.2638888888888889,
+        "numeric_match": 0.20833333333333334,
+        "levenshtein_sim": 0.3184027777777778,
+        "primary_acc": 0.2638888888888889,
+        "precision": 0.7307692307692307,
+        "f1": 0.38775510204081626,
+        "hallucination_rate": 0.0
+      },
+      "expiry_or_best_before": {
+        "type": "date",
+        "gt_count": 68,
+        "pred_count": 23,
+        "exact_match": 0.1323529411764706,
+        "numeric_match": 0.23529411764705882,
+        "levenshtein_sim": 0.21177895576835384,
+        "primary_acc": 0.29411764705882354,
+        "precision": 0.8695652173913043,
+        "f1": 0.4395604395604396,
+        "hallucination_rate": 0.0
+      },
+      "batch_number": {
+        "type": "exact",
+        "gt_count": 70,
+        "pred_count": 39,
+        "exact_match": 0.3142857142857143,
+        "numeric_match": null,
+        "levenshtein_sim": 0.34698412698412695,
+        "primary_acc": 0.3142857142857143,
+        "precision": 0.5641025641025641,
+        "f1": 0.40366972477064217,
+        "hallucination_rate": 0.0
+      },
+      "manufacturer_packer_importer": {
+        "type": "text",
+        "gt_count": 37,
+        "pred_count": 18,
+        "exact_match": 0.02702702702702703,
+        "numeric_match": null,
+        "levenshtein_sim": 0.14999781718865443,
+        "primary_acc": 0.02702702702702703,
+        "precision": 0.05555555555555555,
+        "f1": 0.03636363636363636,
+        "hallucination_rate": 0.02702702702702703
+      },
+      "consumer_care": {
+        "type": "text",
+        "gt_count": 28,
+        "pred_count": 22,
+        "exact_match": 0.14285714285714285,
+        "numeric_match": null,
+        "levenshtein_sim": 0.6432861512351299,
+        "primary_acc": 0.5714285714285714,
+        "precision": 0.7272727272727273,
+        "f1": 0.64,
+        "hallucination_rate": 0.021739130434782608
+      },
+      "fssai_number": {
+        "type": "exact",
+        "gt_count": 18,
+        "pred_count": 12,
+        "exact_match": 0.6111111111111112,
+        "numeric_match": null,
+        "levenshtein_sim": 0.6428571428571428,
+        "primary_acc": 0.6111111111111112,
+        "precision": 0.9166666666666666,
+        "f1": 0.7333333333333334,
+        "hallucination_rate": 0.0
+      },
+      "ingredients": {
+        "type": "text",
+        "gt_count": 22,
+        "pred_count": 17,
+        "exact_match": 0.0,
+        "numeric_match": null,
+        "levenshtein_sim": 0.328392104162855,
+        "primary_acc": 0.0,
+        "precision": 0.0,
+        "f1": 0.0,
+        "hallucination_rate": 0.019230769230769232
+      },
+      "allergens": {
+        "type": "text",
+        "gt_count": 2,
+        "pred_count": 0,
+        "exact_match": 0.0,
+        "numeric_match": null,
+        "levenshtein_sim": 0.0,
+        "primary_acc": 0.0,
+        "precision": null,
+        "f1": 0.0,
+        "hallucination_rate": 0.0
+      },
+      "nutrition_facts": {
+        "type": "text",
+        "gt_count": 4,
+        "pred_count": 10,
+        "exact_match": 0.0,
+        "numeric_match": null,
+        "levenshtein_sim": 0.3132283620478755,
+        "primary_acc": 0.0,
+        "precision": 0.0,
+        "f1": 0.0,
+        "hallucination_rate": 0.08571428571428572
+      },
+      "warnings_safety": {
+        "type": "text",
+        "gt_count": 8,
+        "pred_count": 0,
+        "exact_match": 0.0,
+        "numeric_match": null,
+        "levenshtein_sim": 0.0,
+        "primary_acc": 0.0,
+        "precision": null,
+        "f1": 0.0,
+        "hallucination_rate": 0.0
+      },
+      "warranty": {
+        "type": "text",
+        "gt_count": 0,
+        "pred_count": 0,
+        "exact_match": null,
+        "numeric_match": null,
+        "levenshtein_sim": null,
+        "primary_acc": null,
+        "precision": null,
+        "f1": null,
+        "hallucination_rate": 0.0
+      }
+    },
+    "errors": [
+      {
+        "item_id": "0083.jpg",
+        "field": "barcode",
+        "gt": "8906021126168",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0090.jpg",
+        "field": "barcode",
+        "gt": "8906005666345",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0189.jpg",
+        "field": "barcode",
+        "gt": "0713541961173",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0380.jpeg",
+        "field": "barcode",
+        "gt": "8906062341063",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0547.jpeg",
+        "field": "barcode",
+        "gt": "8901030980084",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0083.jpg",
+        "field": "category",
+        "gt": "food_beverage",
+        "pred": "household_cleaning",
+        "lev_sim": 0.278
+      },
+      {
+        "item_id": "0350.jpg",
+        "field": "category",
+        "gt": "food_beverage",
+        "pred": "electronics",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0380.jpeg",
+        "field": "category",
+        "gt": "household_cleaning",
+        "pred": "food_beverage",
+        "lev_sim": 0.278
+      },
+      {
+        "item_id": "0383.jpeg",
+        "field": "category",
+        "gt": "household_cleaning",
+        "pred": "food_beverage",
+        "lev_sim": 0.278
+      },
+      {
+        "item_id": "0385.jpeg",
+        "field": "category",
+        "gt": "household_cleaning",
+        "pred": "electronics",
+        "lev_sim": 0.278
+      },
+      {
+        "item_id": "0390.jpeg",
+        "field": "category",
+        "gt": "household_cleaning",
+        "pred": "food_beverage",
+        "lev_sim": 0.278
+      },
+      {
+        "item_id": "0395.jpeg",
+        "field": "category",
+        "gt": "household_cleaning",
+        "pred": "food_beverage",
+        "lev_sim": 0.278
+      },
+      {
+        "item_id": "0397.jpeg",
+        "field": "category",
+        "gt": "household_cleaning",
+        "pred": "food_beverage",
+        "lev_sim": 0.278
+      },
+      {
+        "item_id": "0398.jpeg",
+        "field": "category",
+        "gt": "household_cleaning",
+        "pred": "electronics",
+        "lev_sim": 0.278
+      },
+      {
+        "item_id": "0402.jpeg",
+        "field": "category",
+        "gt": "household_cleaning",
+        "pred": "cosmetics_personal_care",
+        "lev_sim": 0.174
+      },
+      {
+        "item_id": "0403.jpeg",
+        "field": "category",
+        "gt": "household_cleaning",
+        "pred": "cosmetics_personal_care",
+        "lev_sim": 0.174
+      },
+      {
+        "item_id": "0535.jpeg",
+        "field": "category",
+        "gt": "food_beverage",
+        "pred": "household_cleaning",
+        "lev_sim": 0.278
+      },
+      {
+        "item_id": "0566.jpeg",
+        "field": "category",
+        "gt": "food_beverage",
+        "pred": "household_cleaning",
+        "lev_sim": 0.278
+      },
+      {
+        "item_id": "0029.jpg",
+        "field": "brand",
+        "gt": "Elite",
+        "pred": "6 kg (5kg + 1 kg Extra)",
+        "lev_sim": 0.043
+      },
+      {
+        "item_id": "0120.jpg",
+        "field": "brand",
+        "gt": "Aachi",
+        "pred": "Your, deep fry",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0145.jpg",
+        "field": "brand",
+        "gt": "Aachi",
+        "pred": "HTeR",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0149.jpg",
+        "field": "brand",
+        "gt": "Aachi",
+        "pred": ":50g",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0205.jpg",
+        "field": "brand",
+        "gt": "Aachi",
+        "pred": "rLDIC",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0272.jpg",
+        "field": "brand",
+        "gt": "BRITANNIA",
+        "pred": "OLD",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0296.jpg",
+        "field": "brand",
+        "gt": "ITC",
+        "pred": "k your",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0317.jpg",
+        "field": "brand",
+        "gt": "Britannia",
+        "pred": "CUITS NET WEIGHT",
+        "lev_sim": 0.25
+      },
+      {
+        "item_id": "0338.jpg",
+        "field": "brand",
+        "gt": "CANAAN FOODS",
+        "pred": "fssat",
+        "lev_sim": 0.083
+      },
+      {
+        "item_id": "0395.jpeg",
+        "field": "brand",
+        "gt": "Jyothy Labs",
+        "pred": "by \"detalls, Teler frst foul",
+        "lev_sim": 0.179
+      },
+      {
+        "item_id": "0397.jpeg",
+        "field": "brand",
+        "gt": "ALL OUT",
+        "pred": "and Pest Groups: for adult mosquitoes.",
+        "lev_sim": 0.158
+      },
+      {
+        "item_id": "0398.jpeg",
+        "field": "brand",
+        "gt": "ALL OUT",
+        "pred": "Rs.90.0085.00",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0402.jpeg",
+        "field": "brand",
+        "gt": "All Out",
+        "pred": "(Incl. of all taxes)",
+        "lev_sim": 0.2
+      },
+      {
+        "item_id": "0447.jpeg",
+        "field": "brand",
+        "gt": "Coca-Cola",
+        "pred": "USP Rs.0.08/ml",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0456.jpeg",
+        "field": "brand",
+        "gt": "Lehar",
+        "pred": "SOOS",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0464.jpeg",
+        "field": "brand",
+        "gt": "Saffola",
+        "pred": "Diets low in sodium help in reduction of",
+        "lev_sim": 0.075
+      },
+      {
+        "item_id": "0501.jpeg",
+        "field": "brand",
+        "gt": "Nescafé",
+        "pred": "UAT",
+        "lev_sim": 0.143
+      },
+      {
+        "item_id": "0518.jpeg",
+        "field": "brand",
+        "gt": "Britannia",
+        "pred": "0.7g",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0535.jpeg",
+        "field": "brand",
+        "gt": "Horlicks",
+        "pred": "Carbohydrate-74 g, Dietary",
+        "lev_sim": 0.115
+      },
+      {
+        "item_id": "0537.jpeg",
+        "field": "brand",
+        "gt": "Rajam",
+        "pred": "Since 1989",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0547.jpeg",
+        "field": "brand",
+        "gt": "Kissan",
+        "pred": "ISEAN",
+        "lev_sim": 0.667
+      },
+      {
+        "item_id": "0566.jpeg",
+        "field": "brand",
+        "gt": "Kissan",
+        "pred": "A 3018 L1 09:35",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0568.jpeg",
+        "field": "brand",
+        "gt": "Rajam",
+        "pred": "Gume",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0569.jpeg",
+        "field": "brand",
+        "gt": "TastyMa",
+        "pred": "fssal",
+        "lev_sim": 0.143
+      },
+      {
+        "item_id": "0570.jpeg",
+        "field": "brand",
+        "gt": "TastyMa",
+        "pred": "fssal",
+        "lev_sim": 0.143
+      },
+      {
+        "item_id": "0571.jpeg",
+        "field": "brand",
+        "gt": "TastyMa",
+        "pred": "Issal",
+        "lev_sim": 0.143
+      },
+      {
+        "item_id": "0572.jpeg",
+        "field": "brand",
+        "gt": "TastyMa",
+        "pred": "Feel the Taste",
+        "lev_sim": 0.143
+      },
+      {
+        "item_id": "0573.jpeg",
+        "field": "brand",
+        "gt": "TastyMa",
+        "pred": "Feel the Taste",
+        "lev_sim": 0.143
+      },
+      {
+        "item_id": "0574.jpeg",
+        "field": "brand",
+        "gt": "TastyMa",
+        "pred": "Feel the Taste",
+        "lev_sim": 0.143
+      },
+      {
+        "item_id": "0575.jpeg",
+        "field": "brand",
+        "gt": "TastyMa",
+        "pred": "fssa",
+        "lev_sim": 0.286
+      },
+      {
+        "item_id": "0576.jpeg",
+        "field": "brand",
+        "gt": "TastyMa",
+        "pred": "Feel the Taste",
+        "lev_sim": 0.143
+      },
+      {
+        "item_id": "0577.jpeg",
+        "field": "brand",
+        "gt": "TastyMa",
+        "pred": "Issai",
+        "lev_sim": 0.143
+      },
+      {
+        "item_id": "0578.jpeg",
+        "field": "brand",
+        "gt": "TastyMa",
+        "pred": "Feel the Taste",
+        "lev_sim": 0.143
+      },
+      {
+        "item_id": "0579.jpeg",
+        "field": "brand",
+        "gt": "TastyMa",
+        "pred": "fssal",
+        "lev_sim": 0.143
+      },
+      {
+        "item_id": "0580.jpeg",
+        "field": "brand",
+        "gt": "TastyMa",
+        "pred": "WEIGU.nong",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0029.jpg",
+        "field": "product_name",
+        "gt": "Chakki Atta Wheat Flour",
+        "pred": "NET QUANTITY",
+        "lev_sim": 0.13
+      },
+      {
+        "item_id": "0083.jpg",
+        "field": "product_name",
+        "gt": "Hing Powder",
+        "pred": "USEBY",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0120.jpg",
+        "field": "product_name",
+        "gt": "Mixed Masala Powder",
+        "pred": "Yam and Potato.",
+        "lev_sim": 0.211
+      },
+      {
+        "item_id": "0145.jpg",
+        "field": "product_name",
+        "gt": "Sambar Powder",
+        "pred": ",315i",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0149.jpg",
+        "field": "product_name",
+        "gt": "Mixed Masala Powder",
+        "pred": "NEWEIGHT",
+        "lev_sim": 0.053
+      },
+      {
+        "item_id": "0241.jpg",
+        "field": "product_name",
+        "gt": "Noodles",
+        "pred": "KADATHUR",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0272.jpg",
+        "field": "product_name",
+        "gt": "Marie Gold Biscuits",
+        "pred": "Vitamins+",
+        "lev_sim": 0.105
+      },
+      {
+        "item_id": "0293.jpg",
+        "field": "product_name",
+        "gt": "Vita Orange Biscuits",
+        "pred": "NET WEIGHT:",
+        "lev_sim": 0.25
+      },
+      {
+        "item_id": "0303.jpg",
+        "field": "product_name",
+        "gt": "Sliced Cake",
+        "pred": "FOR ILLUSTRATION PURPOSE ONLY",
+        "lev_sim": 0.103
+      },
+      {
+        "item_id": "0317.jpg",
+        "field": "product_name",
+        "gt": "Biscuits",
+        "pred": "0.16/g",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0338.jpg",
+        "field": "product_name",
+        "gt": "90's Kids Marshmallow",
+        "pred": "CANAAN",
+        "lev_sim": 0.095
+      },
+      {
+        "item_id": "0359.jpg",
+        "field": "product_name",
+        "gt": "Red Velvet Marble Sliced Cake",
+        "pred": "FOR ILLUSTRATION PURPOSE",
+        "lev_sim": 0.207
+      },
+      {
+        "item_id": "0383.jpeg",
+        "field": "product_name",
+        "gt": "Rin Matic",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0395.jpeg",
+        "field": "product_name",
+        "gt": "Household Insecticide - Mosquito Coils",
+        "pred": "Activity:",
+        "lev_sim": 0.132
+      },
+      {
+        "item_id": "0397.jpeg",
+        "field": "product_name",
+        "gt": "Transfluthrin (Mosquito Coil)",
+        "pred": "nett powder-50.000%,3aw",
+        "lev_sim": 0.069
+      },
+      {
+        "item_id": "0398.jpeg",
+        "field": "product_name",
+        "gt": "Liquid Refill",
+        "pred": "Rs.1.89/ml",
+        "lev_sim": 0.077
+      },
+      {
+        "item_id": "0402.jpeg",
+        "field": "product_name",
+        "gt": "All Out ULTRA kit Liquid Vaporiser (Household Insecticide)",
+        "pred": "Rs.105.00/U",
+        "lev_sim": 0.034
+      },
+      {
+        "item_id": "0454.jpeg",
+        "field": "product_name",
+        "gt": "CARBONATED WATER",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0456.jpeg",
+        "field": "product_name",
+        "gt": "Soda",
+        "pred": "TOTAL",
+        "lev_sim": 0.4
+      },
+      {
+        "item_id": "0464.jpeg",
+        "field": "product_name",
+        "gt": "Oats",
+        "pred": "soaiu",
+        "lev_sim": 0.4
+      },
+      {
+        "item_id": "0495.jpeg",
+        "field": "product_name",
+        "gt": "Coffee-Chicory Mixture",
+        "pred": "BEANS & CHISORL",
+        "lev_sim": 0.182
+      },
+      {
+        "item_id": "0501.jpeg",
+        "field": "product_name",
+        "gt": "Sunrise",
+        "pred": "beans are SLOW ROASTED to",
+        "lev_sim": 0.16
+      },
+      {
+        "item_id": "0518.jpeg",
+        "field": "product_name",
+        "gt": "Dairy Whitener",
+        "pred": "70 mg",
+        "lev_sim": 0.071
+      },
+      {
+        "item_id": "0535.jpeg",
+        "field": "product_name",
+        "gt": "Junior Horlicks",
+        "pred": "2. Add 23 g (Approx.",
+        "lev_sim": 0.05
+      },
+      {
+        "item_id": "0537.jpeg",
+        "field": "product_name",
+        "gt": "Sukku Malli Powder",
+        "pred": "6umQ",
+        "lev_sim": 0.111
+      },
+      {
+        "item_id": "0547.jpeg",
+        "field": "product_name",
+        "gt": "Peanut Butter",
+        "pred": "R   AES",
+        "lev_sim": 0.154
+      },
+      {
+        "item_id": "0568.jpeg",
+        "field": "product_name",
+        "gt": "Sukku Malli Powder",
+        "pred": "RAJAM SUKKU MALLI POWDER",
+        "lev_sim": 0.75
+      },
+      {
+        "item_id": "0569.jpeg",
+        "field": "product_name",
+        "gt": "KARABOONTHI",
+        "pred": "Feel the Taste",
+        "lev_sim": 0.071
+      },
+      {
+        "item_id": "0570.jpeg",
+        "field": "product_name",
+        "gt": "GARLIC MIXTURE",
+        "pred": "Feel the Taste",
+        "lev_sim": 0.143
+      },
+      {
+        "item_id": "0571.jpeg",
+        "field": "product_name",
+        "gt": "PEPPER SEVU",
+        "pred": "Feel the Tomhe",
+        "lev_sim": 0.143
+      },
+      {
+        "item_id": "0572.jpeg",
+        "field": "product_name",
+        "gt": "RIBBON MURUKKU CHILLY",
+        "pred": "TastyMa",
+        "lev_sim": 0.048
+      },
+      {
+        "item_id": "0573.jpeg",
+        "field": "product_name",
+        "gt": "BUTTER MURUKKU CHILLY",
+        "pred": "TastyMa",
+        "lev_sim": 0.095
+      },
+      {
+        "item_id": "0574.jpeg",
+        "field": "product_name",
+        "gt": "OMAM KAARA SEVU",
+        "pred": "TastyMa",
+        "lev_sim": 0.133
+      },
+      {
+        "item_id": "0575.jpeg",
+        "field": "product_name",
+        "gt": "KAARA SEVU",
+        "pred": "Feel the Taste",
+        "lev_sim": 0.071
+      },
+      {
+        "item_id": "0576.jpeg",
+        "field": "product_name",
+        "gt": "BUTTER LONG MURUKKU",
+        "pred": "TastyMa",
+        "lev_sim": 0.105
+      },
+      {
+        "item_id": "0577.jpeg",
+        "field": "product_name",
+        "gt": "KERALA CUTTING LONG MURUKKU",
+        "pred": "Feed the Taste",
+        "lev_sim": 0.148
+      },
+      {
+        "item_id": "0578.jpeg",
+        "field": "product_name",
+        "gt": "AVAIL MIXTURE",
+        "pred": "TastyMa",
+        "lev_sim": 0.154
+      },
+      {
+        "item_id": "0579.jpeg",
+        "field": "product_name",
+        "gt": "KAARA BISCUIT ABCD",
+        "pred": "Feel the Taste",
+        "lev_sim": 0.167
+      },
+      {
+        "item_id": "0580.jpeg",
+        "field": "product_name",
+        "gt": "POTATO CHIPS CHILLI",
+        "pred": "apaty ui aate ał wia",
+        "lev_sim": 0.15
+      },
+      {
+        "item_id": "0025.jpg",
+        "field": "mrp",
+        "gt": "83",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0029.jpg",
+        "field": "mrp",
+        "gt": "Rs. 350.00",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0055.jpg",
+        "field": "mrp",
+        "gt": "Rs. 49.00",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0075.jpg",
+        "field": "mrp",
+        "gt": "Rs. 3.00",
+        "pred": "Rs. 0.30",
+        "lev_sim": 0.75
+      },
+      {
+        "item_id": "0083.jpg",
+        "field": "mrp",
+        "gt": "Rs. 165.00",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0090.jpg",
+        "field": "mrp",
+        "gt": "Rs. 48.00",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0120.jpg",
+        "field": "mrp",
+        "gt": "Rs. 31.00",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0145.jpg",
+        "field": "mrp",
+        "gt": "Rs. 50.00",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0149.jpg",
+        "field": "mrp",
+        "gt": "Rs. 23.00",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0150.jpg",
+        "field": "mrp",
+        "gt": "Rs. 36.00",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0162.jpg",
+        "field": "mrp",
+        "gt": "Rs. 150",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0167.jpg",
+        "field": "mrp",
+        "gt": "Rs. 40.00",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0189.jpg",
+        "field": "mrp",
+        "gt": "Rs. 42.00",
+        "pred": "Rs. 24",
+        "lev_sim": 0.556
+      },
+      {
+        "item_id": "0201.jpg",
+        "field": "mrp",
+        "gt": "Rs. 48.00",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0204.jpg",
+        "field": "mrp",
+        "gt": "Rs. 23.00",
+        "pred": "Rs. 906159973863",
+        "lev_sim": 0.312
+      },
+      {
+        "item_id": "0205.jpg",
+        "field": "mrp",
+        "gt": "Rs. 21.00",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0210.jpg",
+        "field": "mrp",
+        "gt": "Rs. 170.00",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0216.jpg",
+        "field": "mrp",
+        "gt": "Rs. 130.00",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0228.jpg",
+        "field": "mrp",
+        "gt": "Rs. 26.00",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0241.jpg",
+        "field": "mrp",
+        "gt": "Rs. 25.00",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0271.jpg",
+        "field": "mrp",
+        "gt": "Rs. 10.00",
+        "pred": "Rs. 0.13",
+        "lev_sim": 0.667
+      },
+      {
+        "item_id": "0293.jpg",
+        "field": "mrp",
+        "gt": "Rs. 15.00",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0296.jpg",
+        "field": "mrp",
+        "gt": "Rs. 25.00",
+        "pred": "Rs. 03",
+        "lev_sim": 0.556
+      },
+      {
+        "item_id": "0303.jpg",
+        "field": "mrp",
+        "gt": "Rs. 30.00",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0317.jpg",
+        "field": "mrp",
+        "gt": "Rs. 5.00",
+        "pred": "Rs. 0.16",
+        "lev_sim": 0.625
+      },
+      {
+        "item_id": "0350.jpg",
+        "field": "mrp",
+        "gt": "Rs. 13.50",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0359.jpg",
+        "field": "mrp",
+        "gt": "Rs. 30.00",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0360.jpg",
+        "field": "mrp",
+        "gt": "Rs. 30.00",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0380.jpeg",
+        "field": "mrp",
+        "gt": "Rs. 49.00",
+        "pred": "Rs. 54.00",
+        "lev_sim": 0.778
+      },
+      {
+        "item_id": "0383.jpeg",
+        "field": "mrp",
+        "gt": "Rs. 115",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0385.jpeg",
+        "field": "mrp",
+        "gt": "Rs. 149",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0395.jpeg",
+        "field": "mrp",
+        "gt": "Rs. 37",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0398.jpeg",
+        "field": "mrp",
+        "gt": "Rs. 85.00",
+        "pred": "Rs. 90.00",
+        "lev_sim": 0.778
+      },
+      {
+        "item_id": "0402.jpeg",
+        "field": "mrp",
+        "gt": "Rs. 105.00",
+        "pred": "Rs. 115.00",
+        "lev_sim": 0.9
+      },
+      {
+        "item_id": "0403.jpeg",
+        "field": "mrp",
+        "gt": "Rs. 290.00",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0412.jpeg",
+        "field": "mrp",
+        "gt": "Rs. 99",
+        "pred": "Rs. 0.52",
+        "lev_sim": 0.5
+      },
+      {
+        "item_id": "0447.jpeg",
+        "field": "mrp",
+        "gt": "Rs. 20",
+        "pred": "Rs. 207",
+        "lev_sim": 0.857
+      },
+      {
+        "item_id": "0454.jpeg",
+        "field": "mrp",
+        "gt": "Rs. 40",
+        "pred": "Rs. 2401",
+        "lev_sim": 0.75
+      },
+      {
+        "item_id": "0456.jpeg",
+        "field": "mrp",
+        "gt": "Rs. 20",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0459.jpeg",
+        "field": "mrp",
+        "gt": "Rs. 245.00",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0464.jpeg",
+        "field": "mrp",
+        "gt": "Rs. 99.00",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0495.jpeg",
+        "field": "mrp",
+        "gt": "Rs. 5.00",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0501.jpeg",
+        "field": "mrp",
+        "gt": "Rs. 295",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0518.jpeg",
+        "field": "mrp",
+        "gt": "Rs. 230.00",
+        "pred": "Rs. 0.57",
+        "lev_sim": 0.6
+      },
+      {
+        "item_id": "0527.jpeg",
+        "field": "mrp",
+        "gt": "Rs. 574",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0537.jpeg",
+        "field": "mrp",
+        "gt": "Rs. 60.00",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0547.jpeg",
+        "field": "mrp",
+        "gt": "Rs. 50",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0568.jpeg",
+        "field": "mrp",
+        "gt": "Rs. 60.00",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0083.jpg",
+        "field": "net_quantity",
+        "gt": "100g",
+        "pred": "89001126168 \n L",
+        "lev_sim": 0.154
+      },
+      {
+        "item_id": "0090.jpg",
+        "field": "net_quantity",
+        "gt": "100 g",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0162.jpg",
+        "field": "net_quantity",
+        "gt": "500 g",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0216.jpg",
+        "field": "net_quantity",
+        "gt": "500 ml (455 g)",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0223.jpg",
+        "field": "net_quantity",
+        "gt": "1 L (910 g)",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0296.jpg",
+        "field": "net_quantity",
+        "gt": "133 g",
+        "pred": "100g",
+        "lev_sim": 0.4
+      },
+      {
+        "item_id": "0303.jpg",
+        "field": "net_quantity",
+        "gt": "100 g",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0317.jpg",
+        "field": "net_quantity",
+        "gt": "31.5 g",
+        "pred": "28.4 g",
+        "lev_sim": 0.5
+      },
+      {
+        "item_id": "0350.jpg",
+        "field": "net_quantity",
+        "gt": "45 g",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0359.jpg",
+        "field": "net_quantity",
+        "gt": "100 g",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0360.jpg",
+        "field": "net_quantity",
+        "gt": "110 g",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0390.jpeg",
+        "field": "net_quantity",
+        "gt": "850 ml",
+        "pred": "0ml",
+        "lev_sim": 0.5
+      },
+      {
+        "item_id": "0397.jpeg",
+        "field": "net_quantity",
+        "gt": "(10 + 4 Free) Coils + 1 N Stand",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0402.jpeg",
+        "field": "net_quantity",
+        "gt": "1 N All Out Adjustable Heater (230V~5W) + 1 N Liquid Refill 45 ml",
+        "pred": "45 ml",
+        "lev_sim": 0.077
+      },
+      {
+        "item_id": "0495.jpeg",
+        "field": "net_quantity",
+        "gt": "5 g",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0527.jpeg",
+        "field": "net_quantity",
+        "gt": "1 kg",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0566.jpeg",
+        "field": "net_quantity",
+        "gt": "90 g",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0025.jpg",
+        "field": "mfg_date",
+        "gt": "09.08.2025",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0029.jpg",
+        "field": "mfg_date",
+        "gt": "25/08/2025",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0055.jpg",
+        "field": "mfg_date",
+        "gt": "15/10/25",
+        "pred": "NVJ15",
+        "lev_sim": 0.25
+      },
+      {
+        "item_id": "0083.jpg",
+        "field": "mfg_date",
+        "gt": "MAY 2025",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0090.jpg",
+        "field": "mfg_date",
+        "gt": "09/08/2025",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0120.jpg",
+        "field": "mfg_date",
+        "gt": "JUN 2025",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0145.jpg",
+        "field": "mfg_date",
+        "gt": "AUG 2025",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0149.jpg",
+        "field": "mfg_date",
+        "gt": "NOV 2024",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0150.jpg",
+        "field": "mfg_date",
+        "gt": "AUG 2025",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0162.jpg",
+        "field": "mfg_date",
+        "gt": "SEP'25",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0167.jpg",
+        "field": "mfg_date",
+        "gt": "AUG 2025",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0179.jpg",
+        "field": "mfg_date",
+        "gt": "JUN/2025",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0189.jpg",
+        "field": "mfg_date",
+        "gt": "APR 2025",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0204.jpg",
+        "field": "mfg_date",
+        "gt": "24/03/2025",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0205.jpg",
+        "field": "mfg_date",
+        "gt": "MAR-2025",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0210.jpg",
+        "field": "mfg_date",
+        "gt": "24.08.2025",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0216.jpg",
+        "field": "mfg_date",
+        "gt": "01.08.25",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0223.jpg",
+        "field": "mfg_date",
+        "gt": "06.09.2025",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0228.jpg",
+        "field": "mfg_date",
+        "gt": "12.08.2025",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0241.jpg",
+        "field": "mfg_date",
+        "gt": "29/05/2025",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0271.jpg",
+        "field": "mfg_date",
+        "gt": "22/09/25",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0272.jpg",
+        "field": "mfg_date",
+        "gt": "26/09/25",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0293.jpg",
+        "field": "mfg_date",
+        "gt": "08/08/25",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0296.jpg",
+        "field": "mfg_date",
+        "gt": "08/07/25",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0303.jpg",
+        "field": "mfg_date",
+        "gt": "09/09/25",
+        "pred": "07/01/26",
+        "lev_sim": 0.625
+      },
+      {
+        "item_id": "0317.jpg",
+        "field": "mfg_date",
+        "gt": "22/08/25",
+        "pred": "21/02/26",
+        "lev_sim": 0.625
+      },
+      {
+        "item_id": "0329.jpg",
+        "field": "mfg_date",
+        "gt": "21-AUG-25",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0338.jpg",
+        "field": "mfg_date",
+        "gt": "13.09.25",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0350.jpg",
+        "field": "mfg_date",
+        "gt": "27/09/25",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0359.jpg",
+        "field": "mfg_date",
+        "gt": "22/08/25",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0360.jpg",
+        "field": "mfg_date",
+        "gt": "18/07/25",
+        "pred": "17/11/25",
+        "lev_sim": 0.625
+      },
+      {
+        "item_id": "0383.jpeg",
+        "field": "mfg_date",
+        "gt": "10/09/25",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0385.jpeg",
+        "field": "mfg_date",
+        "gt": "26/06/25",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0395.jpeg",
+        "field": "mfg_date",
+        "gt": "SEP24",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0397.jpeg",
+        "field": "mfg_date",
+        "gt": "02/01/2025",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0398.jpeg",
+        "field": "mfg_date",
+        "gt": "12/07/25",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0402.jpeg",
+        "field": "mfg_date",
+        "gt": "01/02/25",
+        "pred": "Date \n 01",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0403.jpeg",
+        "field": "mfg_date",
+        "gt": "03.03.2025",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0412.jpeg",
+        "field": "mfg_date",
+        "gt": "07/25",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0459.jpeg",
+        "field": "mfg_date",
+        "gt": "29MAR2025",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0464.jpeg",
+        "field": "mfg_date",
+        "gt": "24JUN2025",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0495.jpeg",
+        "field": "mfg_date",
+        "gt": "05/25",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0501.jpeg",
+        "field": "mfg_date",
+        "gt": "AUG/24",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0518.jpeg",
+        "field": "mfg_date",
+        "gt": "11/06/2025",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0527.jpeg",
+        "field": "mfg_date",
+        "gt": "09/08/25",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0535.jpeg",
+        "field": "mfg_date",
+        "gt": "22/04/25",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0537.jpeg",
+        "field": "mfg_date",
+        "gt": "JAN 2025",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0547.jpeg",
+        "field": "mfg_date",
+        "gt": "05/04/25",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0566.jpeg",
+        "field": "mfg_date",
+        "gt": "11/07/25",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0568.jpeg",
+        "field": "mfg_date",
+        "gt": "JAN 2025",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0576.jpeg",
+        "field": "mfg_date",
+        "gt": "07.10.2025",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0577.jpeg",
+        "field": "mfg_date",
+        "gt": "18.08.2025",
+        "pred": "18.08.2026",
+        "lev_sim": 0.9
+      },
+      {
+        "item_id": "0580.jpeg",
+        "field": "mfg_date",
+        "gt": "07.10.2025",
+        "pred": "07.10.2026",
+        "lev_sim": 0.9
+      },
+      {
+        "item_id": "0025.jpg",
+        "field": "expiry_or_best_before",
+        "gt": "06.11.2025",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0029.jpg",
+        "field": "expiry_or_best_before",
+        "gt": "24/11/2025",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0055.jpg",
+        "field": "expiry_or_best_before",
+        "gt": "13/01/26",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0075.jpg",
+        "field": "expiry_or_best_before",
+        "gt": "6.1.27",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0083.jpg",
+        "field": "expiry_or_best_before",
+        "gt": "APR 2027",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0090.jpg",
+        "field": "expiry_or_best_before",
+        "gt": "08/02/2026",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0120.jpg",
+        "field": "expiry_or_best_before",
+        "gt": "MAY 2026",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0145.jpg",
+        "field": "expiry_or_best_before",
+        "gt": "JUL 2026",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0149.jpg",
+        "field": "expiry_or_best_before",
+        "gt": "OCT 2025 (Best Before 12 Months from Packing)",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0150.jpg",
+        "field": "expiry_or_best_before",
+        "gt": "JUL 2026",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0162.jpg",
+        "field": "expiry_or_best_before",
+        "gt": "FEB'26",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0167.jpg",
+        "field": "expiry_or_best_before",
+        "gt": "JUL 2026",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0179.jpg",
+        "field": "expiry_or_best_before",
+        "gt": "MAY/2026",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0204.jpg",
+        "field": "expiry_or_best_before",
+        "gt": "24/03/2026",
+        "pred": "23.00",
+        "lev_sim": 0.3
+      },
+      {
+        "item_id": "0205.jpg",
+        "field": "expiry_or_best_before",
+        "gt": "FEB-2026",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0210.jpg",
+        "field": "expiry_or_best_before",
+        "gt": "23.02.2026",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0216.jpg",
+        "field": "expiry_or_best_before",
+        "gt": "28.01.2026",
+        "pred": "SALEM-636",
+        "lev_sim": 0.1
+      },
+      {
+        "item_id": "0223.jpg",
+        "field": "expiry_or_best_before",
+        "gt": "04.03.2026",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0228.jpg",
+        "field": "expiry_or_best_before",
+        "gt": "11.08.2026",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0241.jpg",
+        "field": "expiry_or_best_before",
+        "gt": "27/11/2025",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0271.jpg",
+        "field": "expiry_or_best_before",
+        "gt": "21/06/26",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0296.jpg",
+        "field": "expiry_or_best_before",
+        "gt": "03/01/26",
+        "pred": "08/07/25",
+        "lev_sim": 0.625
+      },
+      {
+        "item_id": "0303.jpg",
+        "field": "expiry_or_best_before",
+        "gt": "07/01/26",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0317.jpg",
+        "field": "expiry_or_best_before",
+        "gt": "21/02/26",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0329.jpg",
+        "field": "expiry_or_best_before",
+        "gt": "29-NOV-25",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0338.jpg",
+        "field": "expiry_or_best_before",
+        "gt": "12.09.26",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0350.jpg",
+        "field": "expiry_or_best_before",
+        "gt": "25/01/26",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0360.jpg",
+        "field": "expiry_or_best_before",
+        "gt": "17/11/25",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0380.jpeg",
+        "field": "expiry_or_best_before",
+        "gt": "Best before 24 Months from Mfg date",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0397.jpeg",
+        "field": "expiry_or_best_before",
+        "gt": "2 Years from date of manufacturing",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0398.jpeg",
+        "field": "expiry_or_best_before",
+        "gt": "2 Yrs. from Mfg. Date",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0402.jpeg",
+        "field": "expiry_or_best_before",
+        "gt": "2 Yrs. from Mfg. Date",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0412.jpeg",
+        "field": "expiry_or_best_before",
+        "gt": "06/27",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0454.jpeg",
+        "field": "expiry_or_best_before",
+        "gt": "22/12/25",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0459.jpeg",
+        "field": "expiry_or_best_before",
+        "gt": "29MAR2026",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0464.jpeg",
+        "field": "expiry_or_best_before",
+        "gt": "24JUN2026",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0495.jpeg",
+        "field": "expiry_or_best_before",
+        "gt": "Best before 18 months from packaging",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0501.jpeg",
+        "field": "expiry_or_best_before",
+        "gt": "FEB/26",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0518.jpeg",
+        "field": "expiry_or_best_before",
+        "gt": "10/06/2026",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0527.jpeg",
+        "field": "expiry_or_best_before",
+        "gt": "08/08/26",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0535.jpeg",
+        "field": "expiry_or_best_before",
+        "gt": "21/04/26",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0537.jpeg",
+        "field": "expiry_or_best_before",
+        "gt": "DEC 2025",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0547.jpeg",
+        "field": "expiry_or_best_before",
+        "gt": "04/04/26",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0566.jpeg",
+        "field": "expiry_or_best_before",
+        "gt": "10/04/26",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0568.jpeg",
+        "field": "expiry_or_best_before",
+        "gt": "DEC 2025",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0574.jpeg",
+        "field": "expiry_or_best_before",
+        "gt": "Best before 60 DAYS from date of mfg",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0575.jpeg",
+        "field": "expiry_or_best_before",
+        "gt": "Best before 60 DAYS from date of mfg",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0580.jpeg",
+        "field": "expiry_or_best_before",
+        "gt": "Best before 30 DAYS from date of mfg",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0025.jpg",
+        "field": "batch_number",
+        "gt": "21A20908",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0055.jpg",
+        "field": "batch_number",
+        "gt": "NVJ15RCC2",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0075.jpg",
+        "field": "batch_number",
+        "gt": "884",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0083.jpg",
+        "field": "batch_number",
+        "gt": "EMYSR",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0090.jpg",
+        "field": "batch_number",
+        "gt": "08",
+        "pred": "used",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0120.jpg",
+        "field": "batch_number",
+        "gt": "FGYN",
+        "pred": "31",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0145.jpg",
+        "field": "batch_number",
+        "gt": "CHEY",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0149.jpg",
+        "field": "batch_number",
+        "gt": "KRXM",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0150.jpg",
+        "field": "batch_number",
+        "gt": "HUYN",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0162.jpg",
+        "field": "batch_number",
+        "gt": "BC09",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0167.jpg",
+        "field": "batch_number",
+        "gt": "AHTYP",
+        "pred": "USP",
+        "lev_sim": 0.2
+      },
+      {
+        "item_id": "0189.jpg",
+        "field": "batch_number",
+        "gt": "24C12",
+        "pred": "FSMS",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0204.jpg",
+        "field": "batch_number",
+        "gt": "I24C25A10",
+        "pred": "124C25A10",
+        "lev_sim": 0.889
+      },
+      {
+        "item_id": "0205.jpg",
+        "field": "batch_number",
+        "gt": "MREX",
+        "pred": "Incl",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0210.jpg",
+        "field": "batch_number",
+        "gt": "424(S127A242)",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0216.jpg",
+        "field": "batch_number",
+        "gt": "29",
+        "pred": "Net",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0223.jpg",
+        "field": "batch_number",
+        "gt": "09",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0228.jpg",
+        "field": "batch_number",
+        "gt": "A/224",
+        "pred": "MRP",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0271.jpg",
+        "field": "batch_number",
+        "gt": "250922KKB1 U2",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0272.jpg",
+        "field": "batch_number",
+        "gt": "B0925H0",
+        "pred": "OTHER",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0293.jpg",
+        "field": "batch_number",
+        "gt": "18 02B21",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0296.jpg",
+        "field": "batch_number",
+        "gt": "03 06C11",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0317.jpg",
+        "field": "batch_number",
+        "gt": "B08259L",
+        "pred": "M/C",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0329.jpg",
+        "field": "batch_number",
+        "gt": "233 2025",
+        "pred": "233",
+        "lev_sim": 0.375
+      },
+      {
+        "item_id": "0350.jpg",
+        "field": "batch_number",
+        "gt": "E27925A3",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0360.jpg",
+        "field": "batch_number",
+        "gt": "187259F",
+        "pred": "WEST",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0380.jpeg",
+        "field": "batch_number",
+        "gt": "015",
+        "pred": "015PKD",
+        "lev_sim": 0.5
+      },
+      {
+        "item_id": "0383.jpeg",
+        "field": "batch_number",
+        "gt": "B130",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0385.jpeg",
+        "field": "batch_number",
+        "gt": "715",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0390.jpeg",
+        "field": "batch_number",
+        "gt": "5131B09518",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0395.jpeg",
+        "field": "batch_number",
+        "gt": "JLPP0924",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0397.jpeg",
+        "field": "batch_number",
+        "gt": "AHDA001TR",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0398.jpeg",
+        "field": "batch_number",
+        "gt": "U6DG148TN",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0403.jpeg",
+        "field": "batch_number",
+        "gt": "G098",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0412.jpeg",
+        "field": "batch_number",
+        "gt": "B179",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0447.jpeg",
+        "field": "batch_number",
+        "gt": "I24C8P2A",
+        "pred": "USP",
+        "lev_sim": 0.125
+      },
+      {
+        "item_id": "0456.jpeg",
+        "field": "batch_number",
+        "gt": "BNAG5281C15G25",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0459.jpeg",
+        "field": "batch_number",
+        "gt": "AD0325II29",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0464.jpeg",
+        "field": "batch_number",
+        "gt": "AJ0625II24",
+        "pred": "24JUN2026",
+        "lev_sim": 0.2
+      },
+      {
+        "item_id": "0495.jpeg",
+        "field": "batch_number",
+        "gt": "25AP25",
+        "pred": "568812",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0501.jpeg",
+        "field": "batch_number",
+        "gt": "42250452LA",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0518.jpeg",
+        "field": "batch_number",
+        "gt": "AC069K",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0527.jpeg",
+        "field": "batch_number",
+        "gt": "0809DA.PA",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0537.jpeg",
+        "field": "batch_number",
+        "gt": "R5J123",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0547.jpeg",
+        "field": "batch_number",
+        "gt": "MBF6127A",
+        "pred": "SEE",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0566.jpeg",
+        "field": "batch_number",
+        "gt": "A 3018",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0568.jpeg",
+        "field": "batch_number",
+        "gt": "R5J123",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0577.jpeg",
+        "field": "batch_number",
+        "gt": "AC00138",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0029.jpg",
+        "field": "manufacturer_packer_importer",
+        "gt": "ELITE AGRO SPECIALITIES, 14/19, SIDCO INDUSTRIAL ESTATE, MUNDATHIKODE PANCHAYTH, PERINGANDOOR P. O., THRISSUR - 680 581, KERALA, INDIA",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0105.jpg",
+        "field": "manufacturer_packer_importer",
+        "gt": "SAKTHI MASALA (P) LTD., Erode - 638004, T.N. INDIA",
+        "pred": "Manufactured By:",
+        "lev_sim": 0.14
+      },
+      {
+        "item_id": "0112.jpg",
+        "field": "manufacturer_packer_importer",
+        "gt": "SAKTHI MASALA (P) LTD., Erode - 638004, T.N. INDIA",
+        "pred": "Manufactured By:",
+        "lev_sim": 0.14
+      },
+      {
+        "item_id": "0115.jpg",
+        "field": "manufacturer_packer_importer",
+        "gt": "SAKTHI MASALA (P) LTD., Mamarathupalayam, Erode - 638004, T.N. INDIA",
+        "pred": "Manufactured By:",
+        "lev_sim": 0.118
+      },
+      {
+        "item_id": "0120.jpg",
+        "field": "manufacturer_packer_importer",
+        "gt": "Aachi Masala Foods, 34th Street, I-Block, Anna Nagar West",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0145.jpg",
+        "field": "manufacturer_packer_importer",
+        "gt": "Aachi Masala Foods, Anna Nagar",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0162.jpg",
+        "field": "manufacturer_packer_importer",
+        "gt": "Manufactured & Marketed by: KALAIVANI COTTAGE INDUSTRIES, Plot No. 1, Lakeview Garden, Vachala Nag, Korattur, Chennai - 600 076.",
+        "pred": "Manufactured & Marketed by:",
+        "lev_sim": 0.211
+      },
+      {
+        "item_id": "0205.jpg",
+        "field": "manufacturer_packer_importer",
+        "gt": "Marketed by: Aachi Masala Foods, No.1926, Ishwarya Colony, Chennai - 600 040",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0216.jpg",
+        "field": "manufacturer_packer_importer",
+        "gt": "Manufactured & Marketed by: OM MURUGAA, #271/5, North Lane, Suramangalam Main Road, SALEM - 636 009, TN",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0303.jpg",
+        "field": "manufacturer_packer_importer",
+        "gt": "Plot Nos. X 35 & 36, Raninagar, W.B.I.I.D.C., PO: Patkata, Dist: Jalpaiguri, West Bengal, PIN: 735133; Regd. Office & Works: Plot No. 117, Road No. 4, KIADB Jigani Phase, Bangalore Urban (Karnataka) - 560105",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0317.jpg",
+        "field": "manufacturer_packer_importer",
+        "gt": "Britannia Industries Ltd.",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0338.jpg",
+        "field": "manufacturer_packer_importer",
+        "gt": "Pkd & Mkd By: Nellai Marketing, Plot No: H, Brindhavan Nagar, Valasaravakkam, Chennai- 600 087, Tamilnadu",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0350.jpg",
+        "field": "manufacturer_packer_importer",
+        "gt": "Southern Bakeries Pvt. Ltd.: Regd. Office & Works: Plot No. 117, Road No. 4, KIADB Jigani Industrial Area, 2nd Phase, Bangalore Urban (Karnataka) - 560105",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0360.jpg",
+        "field": "manufacturer_packer_importer",
+        "gt": "Marketed By: BRITANNIA INDUSTRIES LTD., 5/1 A HUNGERFORD STREET, KOLKATA-700017, WEST BENGAL (A WADIA Enterprise); Pkg. Mtrl. Mfd. By: Huhtamaki India Ltd.",
+        "pred": "Pkg. Mtrl Mfd By: Huhtamaki India Lid\nMarketed By: BRITANNIA INDUSTRIES LT",
+        "lev_sim": 0.219
+      },
+      {
+        "item_id": "0380.jpeg",
+        "field": "manufacturer_packer_importer",
+        "gt": "Pkg. Mtrl. Mfd. by : Paharpur 3P Unit II Pvt. Ltd., Sricity (A.P.)",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0395.jpeg",
+        "field": "manufacturer_packer_importer",
+        "gt": "Jyothy Labs Limited",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0397.jpeg",
+        "field": "manufacturer_packer_importer",
+        "gt": "ALL OUT used under authority from S.C. Johnson & Son., Inc., Racine, Wisconsin, USA.",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0398.jpeg",
+        "field": "manufacturer_packer_importer",
+        "gt": "Manufactured & Marketed by: Brillon Consumer Products Pvt. Ltd., Regd. Office: 10th Floor, Tower 2, AIPL Business Club, Golf Course Ext. Road, Sector 62, Gurugram, Haryana - 122 018, India. Works: U6, Unit No. 6, Dag No. 13 KA, Bamunimaidan Industrial Area, Guwahati, Assam - 781021, India.",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0402.jpeg",
+        "field": "manufacturer_packer_importer",
+        "gt": "Manufactured & Marketed by: Brillon Consumer Products Pvt. Ltd., Regd. Office: 10th Floor, Tower 2, AIPL Business Club, Golf Course Ext. Road, Sector 62, Gurugram, Haryana - 122 018, India.",
+        "pred": "Manufactured & Marketed by: Brillon Consumer Products Pvt. Ltd., Regd. Office: 10th Floor, Tower 2,",
+        "lev_sim": 0.524
+      },
+      {
+        "item_id": "0412.jpeg",
+        "field": "manufacturer_packer_importer",
+        "gt": "Hindustan Unilever Limited, Behind IPCA Laboratories, Village Athal, Silvassa, D&NH&DD - 396 230",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0447.jpeg",
+        "field": "manufacturer_packer_importer",
+        "gt": "MFG BY SOUTH INDIA BOTTLING Co. PVT. LTD., B163-170, SIPCOT INDL. GROWTH CENTRE, NH7, GANGAIKONDAN VILLAGE, TIRUNELVELI DIST., TAMILNADU-627 352. MARKETED BY HINDUSTAN COCA-COLA BEVERAGES PVT. LTD., 303 & 304, BAANI ADDRESS 1, GOLF CRS RD, SEC-56, GURUGRAM-122011, HARYANA",
+        "pred": "MFG BY SOUTH INDIA BOTTLING Co. PVT. LTD.\nMARKETED BY HINDUSTAN COCA-COLA\nADDRESS:SAMEASMFGBYADDRESS\nMFG BY ADDRESS",
+        "lev_sim": 0.335
+      },
+      {
+        "item_id": "0518.jpeg",
+        "field": "manufacturer_packer_importer",
+        "gt": "Britannia Industries Ltd., Tower C, Whitefield, Karnataka",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0527.jpeg",
+        "field": "manufacturer_packer_importer",
+        "gt": "Hindustan Unilever Limited",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0535.jpeg",
+        "field": "manufacturer_packer_importer",
+        "gt": "Hindustan Unilever Ltd. (HUL), Chakala, 400099, Maharashtra",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0569.jpeg",
+        "field": "manufacturer_packer_importer",
+        "gt": "Mfg : Packed and Marketed By Sri Lakshmi Agencies, Alagapuram, Salem-636016, Tamilnadu",
+        "pred": "Mfg: Packed and Marketed By",
+        "lev_sim": 0.314
+      },
+      {
+        "item_id": "0570.jpeg",
+        "field": "manufacturer_packer_importer",
+        "gt": "Mfg : Packed and Marketed By Sri Lakshmi Agencies, Alagapuram, Salem-636016, Tamilnadu",
+        "pred": "Mfg: Packed and Marketed By",
+        "lev_sim": 0.314
+      },
+      {
+        "item_id": "0571.jpeg",
+        "field": "manufacturer_packer_importer",
+        "gt": "Mfg: Packed and Marketed By Sri Lakshmi Agencies, Alagapuram, Salem-636016, Tamilnadu",
+        "pred": "Mfg: Packed and Marketed By",
+        "lev_sim": 0.318
+      },
+      {
+        "item_id": "0572.jpeg",
+        "field": "manufacturer_packer_importer",
+        "gt": "Mfg : Packed and Marketed By Sri Lakshmi Agencies, Alagapuram, Salem-636016, Tamilnadu",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0573.jpeg",
+        "field": "manufacturer_packer_importer",
+        "gt": "Mfg: Packed and Marketed By Sri Lakshmi Agencies, Alagapuram, Salem-636016, Tamilnadu",
+        "pred": "Mfg: Packed and Marketed By",
+        "lev_sim": 0.318
+      },
+      {
+        "item_id": "0574.jpeg",
+        "field": "manufacturer_packer_importer",
+        "gt": "Mfg: Packed and Marketed By Sri Lakshmi Agencies, Alagapuram, Salem-636016, Tamilnadu",
+        "pred": "Mfg: Packed and Marketed By",
+        "lev_sim": 0.318
+      },
+      {
+        "item_id": "0575.jpeg",
+        "field": "manufacturer_packer_importer",
+        "gt": "Mfg : Packed and Marketed By Sri Lakshmi Agencies, Alagapuram, Salem-636016, Tamilnadu",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0576.jpeg",
+        "field": "manufacturer_packer_importer",
+        "gt": "Mfg : Packed and Marketed By Sri Lakshmi Agencies, Alagapuram, Salem-636016, Tamilnadu",
+        "pred": "Mfg: Packed and Marketed By",
+        "lev_sim": 0.314
+      },
+      {
+        "item_id": "0577.jpeg",
+        "field": "manufacturer_packer_importer",
+        "gt": "Mfg: Packed and Marketed By Sri Lakshmi Agencies, Alagapuram, Salem-636016, Tamilnadu",
+        "pred": "Mfg: Packed and Marketed By",
+        "lev_sim": 0.318
+      },
+      {
+        "item_id": "0578.jpeg",
+        "field": "manufacturer_packer_importer",
+        "gt": "Mfg : Packed and Marketed By Sri Lakshmi Agencies, Alagapuram, Salem-636016, Tamilnadu",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0579.jpeg",
+        "field": "manufacturer_packer_importer",
+        "gt": "Mfg : Packed and Marketed By Sri Lakshmi Agencies, Alagapuram, Salem-636016, Tamilnadu",
+        "pred": "Mfg : Packed and Marketed By",
+        "lev_sim": 0.326
+      },
+      {
+        "item_id": "0580.jpeg",
+        "field": "manufacturer_packer_importer",
+        "gt": "Mfg : Packed and Marketed By Sri Lakshmi Agencies, Alagapuram, Salem-636016, Tamilnadu",
+        "pred": "Mfg : Packed and Marketed By",
+        "lev_sim": 0.326
+      },
+      {
+        "item_id": "0025.jpg",
+        "field": "consumer_care",
+        "gt": "itccares@itc.in",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0029.jpg",
+        "field": "consumer_care",
+        "gt": "Phone: 1800 425 4305 (Toll Free) | Email: customercare@eliteindia.com",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0075.jpg",
+        "field": "consumer_care",
+        "gt": "Phone: +91 97890 95275, 98410 48735",
+        "pred": "Phone: 0041048735",
+        "lev_sim": 0.457
+      },
+      {
+        "item_id": "0162.jpg",
+        "field": "consumer_care",
+        "gt": "Phone: 96009 91258 | Email: dineshrajaa1978@gmail.com",
+        "pred": "Email: oildineshrajaa1978@gmail.com",
+        "lev_sim": 0.547
+      },
+      {
+        "item_id": "0205.jpg",
+        "field": "consumer_care",
+        "gt": "Web: www.aachigroup.com",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0296.jpg",
+        "field": "consumer_care",
+        "gt": "Web: store.itcportal.com",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0317.jpg",
+        "field": "consumer_care",
+        "gt": "Phone: 1-800-4254449 / 1-800-30004530",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0360.jpg",
+        "field": "consumer_care",
+        "gt": "Phone: 1-800-4254449 / 1-800-30004530",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0402.jpeg",
+        "field": "consumer_care",
+        "gt": "Phone: 011-41704999 | Email: care@brillonconsumer.com",
+        "pred": "Email: care@brillonconsumer.com",
+        "lev_sim": 0.585
+      },
+      {
+        "item_id": "0412.jpeg",
+        "field": "consumer_care",
+        "gt": "Phone: 1800-10-22-221 | Email: LEVER.CARE@UNILEVER.COM",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0447.jpeg",
+        "field": "consumer_care",
+        "gt": "Phone: 1800-208-2653 | Email: indiahelpline@coca-cola.com | Web: coke.com",
+        "pred": "Email: 800-208-2653indiahelpline@coca-cola.com",
+        "lev_sim": 0.562
+      },
+      {
+        "item_id": "0518.jpeg",
+        "field": "consumer_care",
+        "gt": "Phone: 1-800-4254449",
+        "pred": "Email: CK@BRITINDIA.COM",
+        "lev_sim": 0.087
+      },
+      {
+        "item_id": "0179.jpg",
+        "field": "fssai_number",
+        "gt": "12413018000867",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0189.jpg",
+        "field": "fssai_number",
+        "gt": "22422582000547",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0447.jpeg",
+        "field": "fssai_number",
+        "gt": "10012011000620",
+        "pred": "10011042000001",
+        "lev_sim": 0.571
+      },
+      {
+        "item_id": "0571.jpeg",
+        "field": "fssai_number",
+        "gt": "12423018000578",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0572.jpeg",
+        "field": "fssai_number",
+        "gt": "12425018001208",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0577.jpeg",
+        "field": "fssai_number",
+        "gt": "12423018000578",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0579.jpeg",
+        "field": "fssai_number",
+        "gt": "12425018001208",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0075.jpg",
+        "field": "ingredients",
+        "gt": "Sunset yellow FCF (15985), Tartrazine (19140), Sodium Chloride",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0083.jpg",
+        "field": "ingredients",
+        "gt": "Gum Arabic, Refined Wheat Flour (Maida, approx 30%) and Asafoetida",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0120.jpg",
+        "field": "ingredients",
+        "gt": "Spice Content - 74% (Red Chilli Powder (48%), Cumin, Dry Ginger)",
+        "pred": "INGREDIENTS: Spice Content-74% (Red Chilli Powder (48%). Cumin Dry Gina",
+        "lev_sim": 0.704
+      },
+      {
+        "item_id": "0149.jpg",
+        "field": "ingredients",
+        "gt": "Spice content - 77% (Red Chilli powder, Coriander, Black Pepper, Cumin, Turmeric, Mustard, Fenugreek, Asafoetida, Ginger, Curry leaves), Toor dal, Gram dal, Rice & Salt",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0189.jpg",
+        "field": "ingredients",
+        "gt": "Water & Acetic Acid",
+        "pred": "Ingredients Water & Acetic Acid 0 713541 961173 fssai ISO 9001:2015",
+        "lev_sim": 0.284
+      },
+      {
+        "item_id": "0338.jpg",
+        "field": "ingredients",
+        "gt": "Sugar, Glucose Corn Syrup, Artificial Flavours, Artificial Colours, Dextrose, Fish Gelatin, Corn Starch",
+        "pred": "Ingredients: Batch No: 462 Sugar, Glucose Corn Syrup, www.canaan-foods.com Artificial Flavours, Pkd & Mkd By: (Online Order) Nellai Marketing Artificial Colours, Plot No: H, Dextrose, Fish Gelatin Brindhavan Nagar, Corn Starch Valasaravakkam, Chennai-600 087,",
+        "lev_sim": 0.398
+      },
+      {
+        "item_id": "0454.jpeg",
+        "field": "ingredients",
+        "gt": "Carbonated Water, Sugar, Acidity Regulator (INS 330), Class II Preservative (INS 211), Permitted Natural and Synthetic Food Colours (INS 150d, INS 122, INS 102, INS 124, INS 133), Added Flavouring Substances (Natural, Nature Identical and Artificial Flavouring Substances (Mixed Fruit))",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0495.jpeg",
+        "field": "ingredients",
+        "gt": "Coffee 70%, Chicory 30%",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0537.jpeg",
+        "field": "ingredients",
+        "gt": "Palm Jaggery, Dried Ginger, Coriander, Pepper, Thippli, Nannari, Athimathuram, Aswagandha, Citharathai, Turmeric, Nutmeg and Fenugreek.",
+        "pred": "INGREDIENTS:PALM JAGGERY, DRIED GIN CORIANDER, PEPPER, THIPPLI, NANNARI, ATHIMATHURAM WAGANDHA, CITHARATHAI, TURMERIC, NUTMEG AND FENEEK. INGREDIENTS AFTER RECONSTITUTION: WATEM PALM JAGGERY, DRIED GINGER, CORIANDER, PEPPER, THIPPLI, NANNARI, ATHIMATHURAM,ASWAGANDHA, CITHARATHAI, TURMERIC, NUTMEG AND FENUGREEK.",
+        "lev_sim": 0.426
+      },
+      {
+        "item_id": "0568.jpeg",
+        "field": "ingredients",
+        "gt": "Palm Jaggery, Dried Ginger, Coriander, Pepper, Thippli, Nannari, Athimathuram, Aswagandha, Citharathai, Turmeric, Nutmeg and Fenugreek.",
+        "pred": "INGREDIENTS:PALM JAGGERY, DRIED GINGER.CORIANDER PEPPER.THIPPLI. NANNARI, ATHIMATHURAM. ASWAGANDHA CITHARATHAI.TURMERIC, NUTMEG AND FENUGREEK INGREDIENTS AFTER RECONSTITUTION: WATER. PALM JAGGERY DRIED GINGER. CORIANDER, PEPPER. THIPPLI. NANNARI ATHIMATHURAM.ASWAGANDHA,CITHARATHAI.TURMERIC NUTMEG AND FENUGREEK.",
+        "lev_sim": 0.394
+      },
+      {
+        "item_id": "0569.jpeg",
+        "field": "ingredients",
+        "gt": "GRAM FLOUR, RICE FLOUR, GRALIC, CHILLY POWDER, SALT, ASAFOETIDA, EDIBLE OIL",
+        "pred": "INGREDIENTS :GRAM FLOUR, RICE FLOUR, GRALIC, CHILL YPOWDER,SALT,ASAFOETIDA,EDIBLE OIL Batch:AC00197 MFD:17.10.2025 8902563851544 (Best before 60 DAYS from date of mfy) WEIGHT:150g",
+        "lev_sim": 0.374
+      },
+      {
+        "item_id": "0570.jpeg",
+        "field": "ingredients",
+        "gt": "GRAM FLOUR, RICE FLOUR, GRALIC, CHILLY POWDER, SALT, ASAFOETIDA, EDIBLE OIL",
+        "pred": "INGREDIENTS :GRAM FLOUR, RICE FLOUR, GRALIC, CHILL YPOWDER,SALT,ASAFOETIDA,EDIBLE OIL Batch:AC00197 MFD:17.10.2025 8902563851629",
+        "lev_sim": 0.523
+      },
+      {
+        "item_id": "0571.jpeg",
+        "field": "ingredients",
+        "gt": "GRAM FLOUR, RICE FLOUR, CHILLY POWDER, SALT, PEPPER, ASAFOETIDA, EDIBLE OIL",
+        "pred": "INGREDIENTS :GRAM FLOUR, RICE FLOUR, CHILLY POWDE SALT,PEPPER,ASAFOETIDA,EDIBLE OIL Batch:AC00138 MFD:18.08.2025 8902563851902",
+        "lev_sim": 0.516
+      },
+      {
+        "item_id": "0572.jpeg",
+        "field": "ingredients",
+        "gt": "GRAM FLOUR, RICE FLOUR, CHILLY POWDER, SALT, ASAFOETIDA, EDIBLE OIL",
+        "pred": "INGREDIENTS :GRAM FLOUR, RICE FLOUR,CHILLY POWD ,SALT, ASAFOETIDA,EDIBLE OIL Batch:AC00187 MFD:07.10.2025 8902563851734",
+        "lev_sim": 0.487
+      },
+      {
+        "item_id": "0573.jpeg",
+        "field": "ingredients",
+        "gt": "RICE FLOUR, GRAM FLOUR, OMAM, EDIBLE OIL, BUTTER, CHILLY, SALT",
+        "pred": "INGREDIENTS :RICE FLOUR, GRAM FLOUR, OMAM, EDIBLE OIL, BUTTER,CHILLY, SALT Batch:AC00138 MFD:18.08.2025 8902563851754",
+        "lev_sim": 0.513
+      },
+      {
+        "item_id": "0574.jpeg",
+        "field": "ingredients",
+        "gt": "GRAM FLOUR, RICE FLOUR, CHILLY POWDER, SALT, OMAM, ASAFOETIDA, EDIBLE OIL",
+        "pred": "INGREDIENTS :GRAM FLOUR, RICE FLOUR, CHILLY POWD SALT,OMAM, ASAFOETIDA,EDIBLE OIL Batch:AC00166 MFD:16.09.2025 8902563851506",
+        "lev_sim": 0.508
+      },
+      {
+        "item_id": "0575.jpeg",
+        "field": "ingredients",
+        "gt": "GRAM FLOUR, RICE FLOUR, GRALIC, CHILLY POWDER, SALT, ASAFOETIDA, EDIBLE OIL",
+        "pred": "INGREDIENTS :GRAM FLOUR, RICE FLOUR, GRALIC, CHILL Y POWDER,SALT, ASAFOETIDA,EDIBLE OIL Batch:AC00187 MFD:07.10.2025",
+        "lev_sim": 0.612
+      },
+      {
+        "item_id": "0576.jpeg",
+        "field": "ingredients",
+        "gt": "RICE FLOUR, GRAM FLOUR, OMAM, EDIBLE OIL, BUTTER, SALT",
+        "pred": "INGREDIENTS :RICE FLOUR, GRAM FLOUR, OMM, E OIL,BUTTER, SALT Batch:AC00187 MFD:0..10.2025 8902663851254 (Best before 60 DAYS from date of mg) WEIGHT:150g",
+        "lev_sim": 0.288
+      },
+      {
+        "item_id": "0577.jpeg",
+        "field": "ingredients",
+        "gt": "GRAM FLOUR, RICE FLOUR, CHILLY POWDER, SALT, ASAFOETIDA, EDIBLE OIL",
+        "pred": "INGREDIENTS :GRAM FLOUR, RICE FLOUR, CHILLY POWDE R,SALT,ASAFOETIDA,EDIBLE OIL 8902563851032 MFD:18.08.2026 WEIGHT:200g (Best before 60",
+        "lev_sim": 0.452
+      },
+      {
+        "item_id": "0578.jpeg",
+        "field": "ingredients",
+        "gt": "GRAM FLOUR, RICE FLOUR, AVIUL, EDIBLE OIL, CHILLY POWDER, SALT, ASAFOETIDA",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0579.jpeg",
+        "field": "ingredients",
+        "gt": "WHEAT FLOUR, MAITHA FLOUR, EDIBLE OIL, BUTTER, SUGAR, CHILLYPOWDER, SALT",
+        "pred": "INGREDIENTS :WHEAT FLOUR,MAITHA FLOUR,EDIBLE OIL BUTTER,SUGAR,CHILLYPOWDER,SALT Batch:AC00187 MFD:07.10.2025 8902563851025",
+        "lev_sim": 0.492
+      },
+      {
+        "item_id": "0580.jpeg",
+        "field": "ingredients",
+        "gt": "POTATO, EDIBLE OIL, SALT, CHILLY POWDER",
+        "pred": "INGREDIENTS :POTATO, EDIBLE OIL,SALT, CHILLY POWDE R Batch:AC00187 MFD:07.10.2026 8902663851406 (Best belore 30 DAY& trom dale al mlg) WEIGHT:100g",
+        "lev_sim": 0.253
+      },
+      {
+        "item_id": "0083.jpg",
+        "field": "allergens",
+        "gt": "Contains Wheat",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0149.jpg",
+        "field": "allergens",
+        "gt": "Contains Mustard",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0115.jpg",
+        "field": "nutrition_facts",
+        "gt": "Serving Size: 5 Tbl (25g), Servings per container: 2, Calories: 98 (Calories from Fat: 27), Total Fat: 3g, Saturated Fat: 1g, Trans Fat: 0g, Cholesterol: 0mg, Sodium: 438mg, Total Carbohydrate: 14g, Dietary Fibre: 1g, Sugar: 0g, Protein: 4g",
+        "pred": "Total Carbohydrate 14g\nTrans Fat 0g\nSaturated Fat1g\nTotal Fat 3 g\nAmount per serving\nServing per container 2\nServing Size 5 Tbl (25g)\nNutrition Facts\nCalones Se\nNet.Wt.\nolesterol 0 mg\nyFibre 19",
+        "lev_sim": 0.229
+      },
+      {
+        "item_id": "0535.jpeg",
+        "field": "nutrition_facts",
+        "gt": "Energy 376 kcal, Protein 12 g, Carbohydrate 74 g, Dietary Fibre 2 g, Total Sugars 40 g (Added Sugar 5 g), Total Fat 4 g, Saturated Fat <3.2 g, Trans Fat <0.1 g, Cholesterol <15 mg, DHA 40 mg, Sodium <400 mg, Vitamins B1 0.8 mg, B2 1 mg, B3 8.7 mg, B6 1.5 mg, B7 8.7 mcg, B9 82 mcg, C 65.2 mg, D 8.2 mcg, K 13 mcg, Calcium 833 mg, Chloride 500 mg, Iodine 97.83 mcg, Magnesium 70.7 mg, Selenium 34.8 mcg, Choline 110 mg",
+        "pred": "Carbohydrate-74 g, Dietary\n2. Add 23 g (Approx.\nFibre-2 g, Total Sug. -40 g of\n2-3 heaped\nspoonful) of\nwhich Added Sugar5 g, Total\nuni ik\n4. t .2\ni  r\n-ns Fat  e'ro\nec n er\nm",
+        "lev_sim": 0.235
+      },
+      {
+        "item_id": "0537.jpeg",
+        "field": "nutrition_facts",
+        "gt": "Per 100 g (approx): Energy 389 kcal, Total Carbohydrate 92 g, Total Sugar 80 g, Fibre 0.8 g, Total Protein 1.6 g, Total Fat 1.6 g, Cholesterol 0 mg, Sodium 81 mg",
+        "pred": "NUTRITIONAL FACTS\nPer 100 gm (approx)\nEnergy value(kcal)\n389\nTotal Carbohydrtae(g)\n92\nTotal Sugar(g)\n80\n8906031880036\nFibre(g)\n0.8\nTotal Protein(g)",
+        "lev_sim": 0.323
+      },
+      {
+        "item_id": "0568.jpeg",
+        "field": "nutrition_facts",
+        "gt": "Per 100 g (approx): Energy 389 kcal, Total Carbohydrate 92 g, Total Sugar 80 g, Cholesterol 0 mg, Sodium 81 mg",
+        "pred": "NUTRITIONALFACTS\nPer 100 gm (approx)\nEnergy value(kcal)\n389\nTotal Carbohydrtae(g)\n92\nTotal Sugar(g)\n80\n8906031880036\nFibre(g)\nTotal Prote\nYOUR OTY",
+        "lev_sim": 0.466
+      },
+      {
+        "item_id": "0380.jpeg",
+        "field": "warnings_safety",
+        "gt": "Caution: Keep out of reach of children. If contact with eyes occurs, rinse with water.",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0390.jpeg",
+        "field": "warnings_safety",
+        "gt": "Keep away from eyes. Seek medical advice. Rinse hands with water after use.",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0395.jpeg",
+        "field": "warnings_safety",
+        "gt": "Keep locked away and out of reach of children. DANGER.",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0397.jpeg",
+        "field": "warnings_safety",
+        "gt": "Keep in cool, dry place away from heat and open flame.",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0398.jpeg",
+        "field": "warnings_safety",
+        "gt": "Inflammable, keep in cool, dry place away from heat and open flame. Keep out of reach of children.",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0447.jpeg",
+        "field": "warnings_safety",
+        "gt": "CONTAINS CAFFEINE. STORE IN A COOL & DRY PLACE, AWAY FROM DIRECT SUNLIGHT.",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0537.jpeg",
+        "field": "warnings_safety",
+        "gt": "Do not use if box is damaged or open. Storage in dry & clean place away from sunlight.",
+        "pred": "",
+        "lev_sim": 0.0
+      },
+      {
+        "item_id": "0568.jpeg",
+        "field": "warnings_safety",
+        "gt": "Do not use if box is damaged or open. Storage in dry & clean place away from sunlight.",
+        "pred": "",
+        "lev_sim": 0.0
+      }
+    ]
+  }
+}
