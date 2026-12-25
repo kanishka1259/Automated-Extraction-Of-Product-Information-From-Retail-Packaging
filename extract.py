@@ -21,6 +21,7 @@ import os
 import re
 import sys
 import tempfile
+import time
 from pathlib import Path
 from typing import Optional
 
@@ -430,11 +431,19 @@ _VLM_MERGE_PROMPT = (
 )
 
 
-def call_vlm(image_path: str, api_key: str, existing: Optional[dict] = None, model: str = "gemini-2.0-flash") -> dict:
+def call_vlm(
+    image_path: str,
+    api_key: str,
+    existing: Optional[dict] = None,
+    model: str = "gemini-3.8-flash",
+    max_retries: int = 3,
+    client=None,
+) -> dict:
     from google import genai
     from google.genai import types
 
-    client = genai.Client(api_key=api_key)
+    if client is None:
+        client = genai.Client(api_key=api_key)
 
     with open(image_path, "rb") as fh:
         image_bytes = fh.read()
@@ -448,18 +457,31 @@ def call_vlm(image_path: str, api_key: str, existing: Optional[dict] = None, mod
     else:
         prompt = _VLM_PROMPT
 
-    response = client.models.generate_content(
-        model=model,
-        contents=[
-            types.Part.from_bytes(data=image_bytes, mime_type=mime_type),
-            prompt,
-        ],
-    )
-
-    raw = response.text.strip()
-    raw = re.sub(r"^```(?:json)?\s*", "", raw)
-    raw = re.sub(r"\s*```$", "", raw)
-    return json.loads(raw)
+    last_err = None
+    for attempt in range(max_retries):
+        try:
+            response = client.models.generate_content(
+                model=model,
+                contents=[
+                    types.Part.from_bytes(data=image_bytes, mime_type=mime_type),
+                    prompt,
+                ],
+            )
+            raw = response.text.strip()
+            raw = re.sub(r"^```(?:json)?\s*", "", raw)
+            raw = re.sub(r"\s*```$", "", raw)
+            return json.loads(raw)
+        except Exception as e:
+            last_err = e
+            err_str = str(e)
+            # Don't retry permanent client/model errors (400/401/403/404)
+            if any(code in err_str for code in ("404", "403", "401", "400", "NOT_FOUND", "INVALID_ARGUMENT")):
+                raise
+            if attempt < max_retries - 1:
+                wait_s = 2 ** (attempt + 1)
+                print(f"  Transient VLM error ({e}); retrying in {wait_s}s...")
+                time.sleep(wait_s)
+    raise last_err
 
 
 # ---------------------------------------------------------------------------
@@ -498,9 +520,10 @@ def extract_single(
     api_key: Optional[str] = None,
     confidence_threshold: float = 0.6,
     no_vlm: bool = False,
-    vlm_model: str = "gemini-2.0-flash",
+    vlm_model: str = "gemini-3.8-flash",
     category_hint: str = "",
     verbose: bool = True,
+    vlm_client=None,
 ) -> PackageInfo:
     path = str(image_path)
     fname = Path(path).name
@@ -530,7 +553,7 @@ def extract_single(
         if verbose:
             print("  Confidence below threshold -> invoking Gemini Vision (" + vlm_model + ")...")
         try:
-            vlm_out = call_vlm(path, api_key=api_key, existing=rules_out, model=vlm_model)
+            vlm_out = call_vlm(path, api_key=api_key, existing=rules_out, model=vlm_model, client=vlm_client)
             source = "rules+vlm"
             if verbose:
                 filled_count = sum(1 for v in vlm_out.values() if v)
@@ -579,8 +602,10 @@ def main():
     ap.add_argument("--max_images", type=int, default=None, help="Limit number of images processed")
 
     ap.add_argument("--api_key", default=os.environ.get("GEMINI_API_KEY"), help="Gemini API Key for Vision fallback")
-    ap.add_argument("--vlm_model", default="gemini-2.0-flash", help="Gemini VLM model (default: gemini-2.0-flash)")
+    ap.add_argument("--vlm_model", default="gemini-3.8-flash", help="Gemini VLM model (default: gemini-3.8-flash)")
     ap.add_argument("--no_vlm", action="store_true", help="Disable VLM fallback entirely")
+    ap.add_argument("--resume", action="store_true", help="Skip images already present in --out_jsonl")
+    ap.add_argument("--vlm_delay", type=float, default=0.0, help="Optional delay (seconds) between VLM calls")
     ap.add_argument(
         "--confidence_threshold", type=float, default=0.6,
         help="Rule confidence below which VLM is invoked (default: 0.6)"
@@ -642,6 +667,27 @@ def main():
     if args.max_images:
         selected = selected[: args.max_images]
 
+    # Load existing records if resuming
+    existing_by_fn = {}
+    if args.resume and args.out_jsonl and os.path.exists(args.out_jsonl):
+        with open(args.out_jsonl, "r", encoding="utf-8") as f:
+            for line in f:
+                if line.strip():
+                    rec = json.loads(line)
+                    fn = rec.get("filename", "")
+                    if fn:
+                        existing_by_fn[fn] = PackageInfo(**{k: rec.get(k, "") for k in PackageInfo.model_fields})
+        print(f"Resuming from '{args.out_jsonl}': {len(existing_by_fn)} images already completed.")
+
+    # Reuse single Gemini client across batch
+    vlm_client = None
+    if not args.no_vlm and args.api_key:
+        try:
+            from google import genai
+            vlm_client = genai.Client(api_key=args.api_key)
+        except Exception as e:
+            print(f"Warning: Could not initialize Gemini client ({e})")
+
     print("\nBatch Extraction:")
     print(f"  Total images available: {len(all_images)}")
     if args.filter_blurry:
@@ -649,31 +695,42 @@ def main():
     if args.filter_duplicates:
         print(f"  Skipped duplicate images: {skipped_dup}")
     print(f"  Selected for extraction: {len(selected)}")
-    print(f"  VLM fallback enabled:    {not args.no_vlm and bool(args.api_key)}")
+    print(f"  VLM fallback enabled:    {not args.no_vlm and bool(args.api_key)} (model: {args.vlm_model})")
 
-    results = []
-    for img_path in selected:
-        meta = audit_meta.get(img_path.name, {})
-        try:
-            r = extract_single(
-                str(img_path), ocr,
-                api_key=args.api_key,
-                confidence_threshold=args.confidence_threshold,
-                no_vlm=args.no_vlm,
-                vlm_model=args.vlm_model,
-                category_hint=meta.get("category", ""),
-                verbose=not args.quiet,
-            )
-            results.append(r)
-        except Exception as e:
-            print("  Failed " + img_path.name + ": " + str(e))
+    results = list(existing_by_fn.values())
+    mode = "a" if (args.resume and existing_by_fn) else "w"
+    jsonl_fh = open(args.out_jsonl, mode, encoding="utf-8") if args.out_jsonl else None
 
-    # Save JSONL
+    try:
+        for img_path in selected:
+            if img_path.name in existing_by_fn:
+                continue
+            meta = audit_meta.get(img_path.name, {})
+            try:
+                r = extract_single(
+                    str(img_path), ocr,
+                    api_key=args.api_key,
+                    confidence_threshold=args.confidence_threshold,
+                    no_vlm=args.no_vlm,
+                    vlm_model=args.vlm_model,
+                    category_hint=meta.get("category", ""),
+                    verbose=not args.quiet,
+                    vlm_client=vlm_client,
+                )
+                results.append(r)
+                if jsonl_fh:
+                    jsonl_fh.write(json.dumps(r.model_dump(), ensure_ascii=False) + "\n")
+                    jsonl_fh.flush()
+                if args.vlm_delay > 0 and "vlm" in r.source:
+                    time.sleep(args.vlm_delay)
+            except Exception as e:
+                print("  Failed " + img_path.name + ": " + str(e))
+    finally:
+        if jsonl_fh:
+            jsonl_fh.close()
+
     if args.out_jsonl:
-        with open(args.out_jsonl, "w", encoding="utf-8") as f:
-            for r in results:
-                f.write(json.dumps(r.model_dump(), ensure_ascii=False) + "\n")
-        print("Wrote " + str(len(results)) + " records -> " + args.out_jsonl)
+        print("Saved " + str(len(results)) + " records -> " + args.out_jsonl)
 
     # Save CSV
     if args.out_csv:
